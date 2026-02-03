@@ -1,0 +1,59 @@
+{
+    "name": "bamilawal/laravel-assessment-module",
+    "description": "A modular, event-driven assessment engine for Laravel-based school management systems. Supports exams, tests, assignments, grading, ranking, audit logs, and result publishing.",
+    "type": "library",
+    "license": "MIT",
+    "version": "1.0.0",
+
+    "keywords": [
+        "laravel",
+        "assessment",
+        "examination",
+        "school-management",
+        "lms",
+        "grading",
+        "results",
+        "education",
+        "audit-logs"
+    ],
+
+    "autoload": {
+        "psr-4": {
+            "Bamilawal\\AssessmentModule\\": "src/"
+        }
+    },
+
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Bamilawal\\AssessmentModule\\Providers\\AssessmentModuleServiceProvider"
+            ]
+        }
+    },
+
+    "authors": [
+        {
+            "name": "Bamilawal",
+            "email": "delasoftng@gmail.com"
+        }
+    ],
+
+    "support": {
+        "issues": "https://github.com/bamilawal/laravel-assessment-module/issues",
+        "source": "https://github.com/bamilawal/laravel-assessment-module"
+    },
+
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^9.0|^10.0|^11.0|^12.0",
+        "illuminate/database": "^9.0|^10.0|^11.0|^12.0",
+        "illuminate/events": "^9.0|^10.0|^11.0|^12.0"
+    },
+
+    "require-dev": {
+        "orchestra/testbench": "^10.9"
+    },
+
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
